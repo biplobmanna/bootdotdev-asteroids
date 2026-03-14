@@ -11,3 +11,4 @@ wheels/
 
 # pygame ignore + extras
 game_state.jsonl
+game_events.jsonl
